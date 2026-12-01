@@ -82,7 +82,7 @@ Then:
   - then say so in the commit.
 - Gate: `make test32` is mandatory, plus the suites for what you touched
   (`make test-run` for user/ programs, `make test-script`, `make test-gui`
-  ...). `make test-all` (49 suites, ~30 minutes) is the release gate
+  ...). `make test-all` (50 suites, ~30 minutes) is the release gate
   before merging into the main line. Never weaken, skip or delete a test.
 - Commit with `git add <files>` (never `-A` or `.`), one commit per wish,
   English message: subject says what, body says why, plus "verified in
@@ -99,7 +99,7 @@ make                 # build agentos32.img (kernel + user.bin + video clip)
 make run32           # interactive QEMU on the live image (Ctrl+A, X quits)
 make live32          # only refresh agentos32-live.img (no QEMU)
 make test32          # the core serial suite (test.sh) on the 32-bit image
-make test-all        # THE RELEASE GATE: 49 headless suites
+make test-all        # THE RELEASE GATE: 50 headless suites
 make test-<name>     # one suite while iterating (script, httpd, usb-fat, vgpu, tour, www, ...)
 make debug32         # QEMU halted with a GDB stub on :1234 (docs/ARCHITECTURE.md, 9)
 make minimal         # lean core build without the games, reports the footprint
